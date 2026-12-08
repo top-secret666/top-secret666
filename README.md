@@ -40,6 +40,19 @@ Unity 6 • C# • URP • ScriptableObjects • Git
 </p>
 
 ---
+## Web Dev Quests (.NET)
+
+```text
+[N1] MALYAKA     —>  Art supplies web shop (ASP.NET Core MVC)
+```
+
+| # | Code | Quest | Stack |
+| ---: | --- | --- | --- |
+| N1 | **MALYAKA** | [MALYAKA](https://github.com/top-secret666/malyaka-shop) — online store for art supplies: catalog by category, cart and checkout | ASP.NET Core · EF Core · SQL Server |
+
+<p align="center">
+  <a href="https://github.com/top-secret666/malyaka-shop"><img src="https://raw.githubusercontent.com/top-secret666/malyaka-shop/main/docs/screenshots/catalog-graphics.png" width="49%" alt="MALYAKA" /></a>
+</p>
 ## Game Dev Quests (Unity)
 
 ```text
