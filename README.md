@@ -114,10 +114,10 @@ Unity 6 • C# • URP • ScriptableObjects • Git
 
 <div align="center">
 
-  <img height="165" src="https://awesome-github-stats.azurewebsites.net/user-stats/top-secret666?cardType=github&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=top-secret666&theme=tokyonight" alt="GitHub stats" />
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=top-secret666&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=top-secret666&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
